@@ -36,7 +36,7 @@ public class SecurityConfig extends WebSecurityConfigurerAdapter {
     AccessDeniedHandler accessDeniedHandler;
     //private SecurityAccessDenied securityAccessDenied;
 
-    /* INFO: Configurar la autenticacion. */
+    /* INFO: Configurar la autenticacion.*/
     @Override
     protected void configure(AuthenticationManagerBuilder auth) throws Exception {
         auth.userDetailsService(userDetailService).passwordEncoder(bcrypt);
